@@ -1,0 +1,323 @@
+{
+  "source": "onegodian.org",
+  "capturedAt": "2027-01-01",
+  "records": {
+    "ogese_term": {
+      "count": 6,
+      "items": [
+        {
+          "id": 6434,
+          "slug": "onegodianese",
+          "status": "publish",
+          "date": "2026-11-08T14:14:39",
+          "link": "https://onegodian.org/onegodianese/term/onegodianese/",
+          "title": "OneGodianese™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 6433,
+          "slug": "onegodianosophy",
+          "status": "publish",
+          "date": "2026-11-08T14:14:39",
+          "link": "https://onegodian.org/onegodianese/term/onegodianosophy/",
+          "title": "OneGodianosophy™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 6432,
+          "slug": "onegodianism",
+          "status": "publish",
+          "date": "2026-11-08T14:14:39",
+          "link": "https://onegodian.org/onegodianese/term/onegodianism/",
+          "title": "OneGodianism™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 6431,
+          "slug": "onegodianity",
+          "status": "publish",
+          "date": "2026-11-08T14:14:39",
+          "link": "https://onegodian.org/onegodianese/term/onegodianity/",
+          "title": "OneGodianity™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 6430,
+          "slug": "onegodianology",
+          "status": "publish",
+          "date": "2026-11-08T14:14:39",
+          "link": "https://onegodian.org/onegodianese/term/onegodianology/",
+          "title": "OneGodianology™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 6429,
+          "slug": "onegodian",
+          "status": "publish",
+          "date": "2026-11-08T14:14:39",
+          "link": "https://onegodian.org/onegodianese/term/onegodian/",
+          "title": "OneGodian™",
+          "excerpt": "<p>&hellip;</p>\n"
+        }
+      ]
+    },
+    "ogm_history_record": {
+      "count": 3,
+      "items": [
+        {
+          "id": 6240,
+          "slug": "2126-preserving-truth-across-generations",
+          "status": "publish",
+          "date": "2026-10-03T12:45:56",
+          "link": "https://onegodian.org/ogm_history_record/2126-preserving-truth-across-generations/",
+          "featured_media": 0,
+          "title": "2126 — Preserving Truth Across Generations",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 6239,
+          "slug": "2026-the-present-development-era",
+          "status": "publish",
+          "date": "2026-10-03T12:45:56",
+          "link": "https://onegodian.org/ogm_history_record/2026-the-present-development-era/",
+          "featured_media": 6312,
+          "title": "2026 — The Present Development Era",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 6238,
+          "slug": "1926-how-an-idea-organizes-people",
+          "status": "publish",
+          "date": "2026-10-03T12:45:56",
+          "link": "https://onegodian.org/ogm_history_record/1926-how-an-idea-organizes-people/",
+          "featured_media": 0,
+          "title": "1926 — How an Idea Organizes People",
+          "excerpt": "<p>&hellip;</p>\n"
+        }
+      ]
+    },
+    "ogme_media": {
+      "count": 0,
+      "items": []
+    },
+    "product": {
+      "count": 21,
+      "items": [
+        {
+          "id": 5371,
+          "slug": "senior-membership-annual",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/senior-membership-annual/",
+          "featured_media": 0,
+          "title": "Senior Membership &#8211; Annual",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5370,
+          "slug": "senior-membership-monthly",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/senior-membership-monthly/",
+          "featured_media": 0,
+          "title": "Senior Membership &#8211; Monthly",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5369,
+          "slug": "student-membership-annual",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/student-membership-annual/",
+          "featured_media": 0,
+          "title": "Student Membership &#8211; Annual",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5368,
+          "slug": "student-membership-monthly",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/student-membership-monthly/",
+          "featured_media": 0,
+          "title": "Student Membership &#8211; Monthly",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5367,
+          "slug": "pet-membership-annual",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/pet-membership-annual/",
+          "featured_media": 0,
+          "title": "Pet Membership &#8211; Annual",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5366,
+          "slug": "pet-membership-monthly",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/pet-membership-monthly/",
+          "featured_media": 0,
+          "title": "Pet Membership &#8211; Monthly",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5365,
+          "slug": "digital-real-estate-membership-annual",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/digital-real-estate-membership-annual/",
+          "featured_media": 0,
+          "title": "Digital Real Estate Membership &#8211; Annual",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5364,
+          "slug": "digital-real-estate-membership-monthly",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/digital-real-estate-membership-monthly/",
+          "featured_media": 0,
+          "title": "Digital Real Estate Membership &#8211; Monthly",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5363,
+          "slug": "business-membership-annual",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/business-membership-annual/",
+          "featured_media": 0,
+          "title": "Business Membership &#8211; Annual",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5362,
+          "slug": "business-membership-monthly",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/business-membership-monthly/",
+          "featured_media": 0,
+          "title": "Business Membership &#8211; Monthly",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5361,
+          "slug": "tribal-membership-annual",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/tribal-membership-annual/",
+          "featured_media": 0,
+          "title": "Tribal Membership &#8211; Annual",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5359,
+          "slug": "spiritual-membership-annual",
+          "status": "publish",
+          "date": "2026-06-27T10:27:42",
+          "link": "https://onegodian.org/product/spiritual-membership-annual/",
+          "featured_media": 0,
+          "title": "Spiritual Membership &#8211; Annual",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5358,
+          "slug": "spiritual-membership-monthly",
+          "status": "publish",
+          "date": "2026-06-27T10:27:41",
+          "link": "https://onegodian.org/product/spiritual-membership-monthly/",
+          "featured_media": 0,
+          "title": "Spiritual Membership &#8211; Monthly",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5003,
+          "slug": "omos-alignment-score",
+          "status": "publish",
+          "date": "2026-05-30T07:57:02",
+          "link": "https://onegodian.org/product/omos-alignment-score/",
+          "featured_media": 5055,
+          "title": "OMOS Alignment Score™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5002,
+          "slug": "identity-journal",
+          "status": "publish",
+          "date": "2026-05-30T07:57:02",
+          "link": "https://onegodian.org/product/identity-journal/",
+          "featured_media": 5048,
+          "title": "Identity Journal™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5001,
+          "slug": "belief-mapper-certificate",
+          "status": "publish",
+          "date": "2026-05-30T07:57:02",
+          "link": "https://onegodian.org/product/belief-mapper-certificate/",
+          "featured_media": 5049,
+          "title": "Belief Mapper Certificate™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 5000,
+          "slug": "belief-mapper-premium-plus",
+          "status": "publish",
+          "date": "2026-05-30T07:57:02",
+          "link": "https://onegodian.org/product/belief-mapper-premium-plus/",
+          "featured_media": 5021,
+          "title": "Belief Mapper Premium Plus™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 4999,
+          "slug": "belief-mapper-premium",
+          "status": "publish",
+          "date": "2026-05-30T07:57:02",
+          "link": "https://onegodian.org/product/belief-mapper-premium/",
+          "featured_media": 5031,
+          "title": "Belief Mapper Premium™",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 4055,
+          "slug": "contribution",
+          "status": "publish",
+          "date": "2026-05-12T15:34:45",
+          "link": "https://onegodian.org/product/contribution/",
+          "featured_media": 4644,
+          "title": "Contribute",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 2295,
+          "slug": "founders-support-package-priority",
+          "status": "publish",
+          "date": "2026-03-10T09:28:57",
+          "link": "https://onegodian.org/product/founders-support-package-priority/",
+          "featured_media": 5009,
+          "title": "Founders Support Package (Priority)",
+          "excerpt": "<p>&hellip;</p>\n"
+        },
+        {
+          "id": 2050,
+          "slug": "founders-digital-vault",
+          "status": "publish",
+          "date": "2026-01-16T14:53:10",
+          "link": "https://onegodian.org/product/founders-digital-vault/",
+          "featured_media": 5081,
+          "title": "Founder’s Digital Vault™",
+          "excerpt": "<p>&hellip;</p>\n"
+        }
+      ]
+    },
+    "onegodian_offering": {
+      "count": 0,
+      "items": []
+    }
+  }
+}
