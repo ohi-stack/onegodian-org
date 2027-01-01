@@ -1,0 +1,3658 @@
+{
+  "source": "onegodian.org WordPress",
+  "scope": "published pages",
+  "capturedAt": "2027-01-01",
+  "count": 365,
+  "records": [
+    {
+      "id": 380056,
+      "slug": "the-g-building",
+      "status": "publish",
+      "modified": "2026-12-18T07:53:20",
+      "link": "https://onegodian.org/the-g-building/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "The G Building"
+    },
+    {
+      "id": 380049,
+      "slug": "headquarters",
+      "status": "publish",
+      "modified": "2026-12-17T15:54:56",
+      "link": "https://onegodian.org/headquarters/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Headquarters"
+    },
+    {
+      "id": 380044,
+      "slug": "city-drive",
+      "status": "publish",
+      "modified": "2026-12-17T15:40:29",
+      "link": "https://onegodian.org/city-drive/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "City Drive"
+    },
+    {
+      "id": 380036,
+      "slug": "security-pavilion",
+      "status": "publish",
+      "modified": "2026-12-17T15:39:16",
+      "link": "https://onegodian.org/security-pavilion/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Security Pavilion"
+    },
+    {
+      "id": 380032,
+      "slug": "robotics-hardware-lab",
+      "status": "publish",
+      "modified": "2026-12-17T05:44:29",
+      "link": "https://onegodian.org/robotics-hardware-lab/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Robotics &#038; Hardware Lab™"
+    },
+    {
+      "id": 380028,
+      "slug": "commerce-pavilion",
+      "status": "publish",
+      "modified": "2026-12-17T05:40:45",
+      "link": "https://onegodian.org/commerce-pavilion/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Commerce Pavilion™"
+    },
+    {
+      "id": 380019,
+      "slug": "hydroponics-center",
+      "status": "publish",
+      "modified": "2026-12-17T05:36:12",
+      "link": "https://onegodian.org/hydroponics-center/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Hydroponics Center™"
+    },
+    {
+      "id": 380020,
+      "slug": "platform-systems-building",
+      "status": "publish",
+      "modified": "2026-12-17T05:33:09",
+      "link": "https://onegodian.org/platform-systems-building/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Platform &#038; Systems Building™"
+    },
+    {
+      "id": 79606,
+      "slug": "publishing-print",
+      "status": "publish",
+      "modified": "2026-12-12T06:04:06",
+      "link": "https://onegodian.org/publishing-print/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Publishing &#038; Print™"
+    },
+    {
+      "id": 79582,
+      "slug": "founder",
+      "status": "publish",
+      "modified": "2026-11-11T22:12:41",
+      "link": "https://onegodian.org/about/founder/",
+      "parent": 2134,
+      "featured_media": 0,
+      "title": "Founder"
+    },
+    {
+      "id": 79290,
+      "slug": "seeger-test",
+      "status": "publish",
+      "modified": "2026-11-08T05:58:32",
+      "link": "https://onegodian.org/seeger-test/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Seeger Test"
+    },
+    {
+      "id": 79277,
+      "slug": "onegodian-neuro-network",
+      "status": "publish",
+      "modified": "2026-11-10T20:24:08",
+      "link": "https://onegodian.org/onegodian-neuro-network/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Neuro Network™"
+    },
+    {
+      "id": 79169,
+      "slug": "onegodianese-lexicon",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:42",
+      "link": "https://onegodian.org/onegodianese-lexicon/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodianese Day Order Lexicon"
+    },
+    {
+      "id": 79150,
+      "slug": "onegodian-org-11-1-26",
+      "status": "publish",
+      "modified": "2026-11-01T20:11:37",
+      "link": "https://onegodian.org/onegodian-org-11-1-26/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian.org (11-1-26)"
+    },
+    {
+      "id": 79094,
+      "slug": "lineage-network",
+      "status": "publish",
+      "modified": "2026-11-10T17:07:01",
+      "link": "https://onegodian.org/lineage-network/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Interactive Lineage Network"
+    },
+    {
+      "id": 79031,
+      "slug": "onegodian-org-2027",
+      "status": "publish",
+      "modified": "2026-10-29T22:01:42",
+      "link": "https://onegodian.org/onegodian-org-2027/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian.org | 2027"
+    },
+    {
+      "id": 6571,
+      "slug": "membership-application",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:53",
+      "link": "https://onegodian.org/membership-application/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Membership Application"
+    },
+    {
+      "id": 6569,
+      "slug": "family-tree",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:51",
+      "link": "https://onegodian.org/family-tree/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Family Tree"
+    },
+    {
+      "id": 6567,
+      "slug": "lineage",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:50",
+      "link": "https://onegodian.org/lineage/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Lineage"
+    },
+    {
+      "id": 6525,
+      "slug": "onegodian-org-v10-25-26",
+      "status": "publish",
+      "modified": "2026-10-25T17:03:14",
+      "link": "https://onegodian.org/onegodian-org-v10-25-26/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian.org (v10.25.26)"
+    },
+    {
+      "id": 6498,
+      "slug": "featured-media",
+      "status": "publish",
+      "modified": "2026-10-25T10:24:50",
+      "link": "https://onegodian.org/featured-media/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Featured Media"
+    },
+    {
+      "id": 6497,
+      "slug": "galleries",
+      "status": "publish",
+      "modified": "2026-10-25T10:24:49",
+      "link": "https://onegodian.org/galleries/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Galleries"
+    },
+    {
+      "id": 6496,
+      "slug": "audio",
+      "status": "publish",
+      "modified": "2026-10-25T10:24:49",
+      "link": "https://onegodian.org/audio/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Audio"
+    },
+    {
+      "id": 6445,
+      "slug": "courses",
+      "status": "publish",
+      "modified": "2026-10-24T14:22:59",
+      "link": "https://onegodian.org/dictionary/courses/",
+      "parent": 6439,
+      "featured_media": 0,
+      "title": "OneGodianese University Courses"
+    },
+    {
+      "id": 6444,
+      "slug": "my-learning",
+      "status": "publish",
+      "modified": "2026-10-24T14:22:59",
+      "link": "https://onegodian.org/dictionary/my-learning/",
+      "parent": 6439,
+      "featured_media": 0,
+      "title": "My OneGodianese Learning"
+    },
+    {
+      "id": 6443,
+      "slug": "portal",
+      "status": "publish",
+      "modified": "2026-10-24T14:22:58",
+      "link": "https://onegodian.org/dictionary/portal/",
+      "parent": 6439,
+      "featured_media": 0,
+      "title": "OneGodianese Learning Portal"
+    },
+    {
+      "id": 6442,
+      "slug": "membership",
+      "status": "publish",
+      "modified": "2026-10-24T14:22:58",
+      "link": "https://onegodian.org/dictionary/membership/",
+      "parent": 6439,
+      "featured_media": 0,
+      "title": "OneGodianese Member Resources"
+    },
+    {
+      "id": 6441,
+      "slug": "learning",
+      "status": "publish",
+      "modified": "2026-10-24T14:22:57",
+      "link": "https://onegodian.org/dictionary/learning/",
+      "parent": 6439,
+      "featured_media": 0,
+      "title": "Learn OneGodianese"
+    },
+    {
+      "id": 6440,
+      "slug": "roots",
+      "status": "publish",
+      "modified": "2026-10-24T14:22:57",
+      "link": "https://onegodian.org/dictionary/roots/",
+      "parent": 6439,
+      "featured_media": 0,
+      "title": "Foundational Root Words"
+    },
+    {
+      "id": 6439,
+      "slug": "dictionary",
+      "status": "publish",
+      "modified": "2026-10-24T14:22:56",
+      "link": "https://onegodian.org/dictionary/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodianese Dictionary"
+    },
+    {
+      "id": 6436,
+      "slug": "onegodian-secure-runtime",
+      "status": "publish",
+      "modified": "2026-10-24T13:34:59",
+      "link": "https://onegodian.org/onegodian-secure-runtime/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Secure Runtime™"
+    },
+    {
+      "id": 6422,
+      "slug": "onegodian",
+      "status": "publish",
+      "modified": "2026-10-24T09:06:04",
+      "link": "https://onegodian.org/onegodian/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian"
+    },
+    {
+      "id": 6354,
+      "slug": "members",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:46",
+      "link": "https://onegodian.org/members/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Members"
+    },
+    {
+      "id": 6342,
+      "slug": "algorithm",
+      "status": "publish",
+      "modified": "2026-10-11T08:41:52",
+      "link": "https://onegodian.org/algorithm/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Algorithm"
+    },
+    {
+      "id": 6339,
+      "slug": "campus",
+      "status": "publish",
+      "modified": "2026-10-11T08:38:27",
+      "link": "https://onegodian.org/campus/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Campus"
+    },
+    {
+      "id": 6302,
+      "slug": "contributor-intake",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:54",
+      "link": "https://onegodian.org/contributor-intake/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Contributor Intake"
+    },
+    {
+      "id": 6301,
+      "slug": "membership-inquiry",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:54",
+      "link": "https://onegodian.org/membership-inquiry/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Membership Inquiry"
+    },
+    {
+      "id": 6300,
+      "slug": "community-inquiry",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:53",
+      "link": "https://onegodian.org/community-inquiry/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Community Inquiry"
+    },
+    {
+      "id": 6299,
+      "slug": "business-inquiry",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:52",
+      "link": "https://onegodian.org/business-inquiry/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Business Inquiry"
+    },
+    {
+      "id": 6298,
+      "slug": "development-inquiry",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:52",
+      "link": "https://onegodian.org/development-inquiry/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Development Inquiry"
+    },
+    {
+      "id": 6293,
+      "slug": "belief-map",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:34",
+      "link": "https://onegodian.org/belief-map/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Personal Belief Map"
+    },
+    {
+      "id": 6291,
+      "slug": "belief-mapper-lite",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:33",
+      "link": "https://onegodian.org/belief-mapper-lite/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Identity &#038; Belief Mapper Lite"
+    },
+    {
+      "id": 6218,
+      "slug": "creator-network",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:49",
+      "link": "https://onegodian.org/creator-network/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Creator Network"
+    },
+    {
+      "id": 6217,
+      "slug": "affiliate-dashboard",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:49",
+      "link": "https://onegodian.org/affiliate-dashboard/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Affiliate Dashboard"
+    },
+    {
+      "id": 6216,
+      "slug": "member-support",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:48",
+      "link": "https://onegodian.org/member-support/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Member Support"
+    },
+    {
+      "id": 6215,
+      "slug": "member-notifications",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:47",
+      "link": "https://onegodian.org/member-notifications/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Notifications"
+    },
+    {
+      "id": 6213,
+      "slug": "members-directory",
+      "status": "publish",
+      "modified": "2026-10-31T12:37:51",
+      "link": "https://onegodian.org/members-directory/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Members Directory"
+    },
+    {
+      "id": 6211,
+      "slug": "member-messages",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:47",
+      "link": "https://onegodian.org/member-messages/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Messages"
+    },
+    {
+      "id": 6209,
+      "slug": "groups",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:46",
+      "link": "https://onegodian.org/groups/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Community Groups"
+    },
+    {
+      "id": 6207,
+      "slug": "community-members",
+      "status": "publish",
+      "modified": "2026-10-25T10:59:21",
+      "link": "https://onegodian.org/community-members/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Community Members"
+    },
+    {
+      "id": 6206,
+      "slug": "member-ecosystem",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:44",
+      "link": "https://onegodian.org/member-ecosystem/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Member Ecosystem"
+    },
+    {
+      "id": 6205,
+      "slug": "onegodian-date-converter",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:43",
+      "link": "https://onegodian.org/onegodian-date-converter/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Date Converter"
+    },
+    {
+      "id": 6204,
+      "slug": "onegodian-time",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:42",
+      "link": "https://onegodian.org/onegodian-time/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Time"
+    },
+    {
+      "id": 6203,
+      "slug": "onegodian-101-progress",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:41",
+      "link": "https://onegodian.org/onegodian-101-progress/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian 101 Progress"
+    },
+    {
+      "id": 6202,
+      "slug": "onegodian-101",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:41",
+      "link": "https://onegodian.org/onegodian-101/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian 101"
+    },
+    {
+      "id": 6201,
+      "slug": "verified-records",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:41",
+      "link": "https://onegodian.org/verified-records/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Verified Records"
+    },
+    {
+      "id": 6200,
+      "slug": "media-archive",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:40",
+      "link": "https://onegodian.org/media-archive/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Media Archive"
+    },
+    {
+      "id": 6199,
+      "slug": "documents-artifacts",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:40",
+      "link": "https://onegodian.org/documents-artifacts/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Documents &#038; Artifacts"
+    },
+    {
+      "id": 6198,
+      "slug": "creations-inventions",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:39",
+      "link": "https://onegodian.org/creations-inventions/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Creations &#038; Inventions"
+    },
+    {
+      "id": 6197,
+      "slug": "major-milestones",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:38",
+      "link": "https://onegodian.org/major-milestones/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Major Milestones"
+    },
+    {
+      "id": 6196,
+      "slug": "onegodian-origins",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:38",
+      "link": "https://onegodian.org/onegodian-origins/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Origin"
+    },
+    {
+      "id": 6195,
+      "slug": "founder-history",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:38",
+      "link": "https://onegodian.org/founder-history/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Founder History"
+    },
+    {
+      "id": 6194,
+      "slug": "digital-museum",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:37",
+      "link": "https://onegodian.org/digital-museum/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Digital Museum"
+    },
+    {
+      "id": 6193,
+      "slug": "1926-2026-2126",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:36",
+      "link": "https://onegodian.org/1926-2026-2126/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "1926 → 2026 → 2126"
+    },
+    {
+      "id": 6192,
+      "slug": "interactive-timeline",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:36",
+      "link": "https://onegodian.org/interactive-timeline/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Interactive Timeline"
+    },
+    {
+      "id": 6191,
+      "slug": "history-legacy",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:35",
+      "link": "https://onegodian.org/history-legacy/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "History &#038; Legacy"
+    },
+    {
+      "id": 6189,
+      "slug": "journey",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:35",
+      "link": "https://onegodian.org/journey/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Journey"
+    },
+    {
+      "id": 6188,
+      "slug": "identity-belief-mapper",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:34",
+      "link": "https://onegodian.org/identity-belief-mapper/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Identity &#038; Belief Mapper"
+    },
+    {
+      "id": 6187,
+      "slug": "onegodian-ally",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:33",
+      "link": "https://onegodian.org/onegodian-ally/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Ally"
+    },
+    {
+      "id": 6186,
+      "slug": "profile",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:32",
+      "link": "https://onegodian.org/profile/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Member Profile"
+    },
+    {
+      "id": 6182,
+      "slug": "onegodian-org-v10-3-26",
+      "status": "publish",
+      "modified": "2026-11-08T11:20:13",
+      "link": "https://onegodian.org/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian.org (v10.3.26)"
+    },
+    {
+      "id": 6134,
+      "slug": "onegodian-org-9-17-26",
+      "status": "publish",
+      "modified": "2026-09-17T19:46:25",
+      "link": "https://onegodian.org/onegodian-org-9-17-26/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian.org | 9.17.26"
+    },
+    {
+      "id": 6032,
+      "slug": "onegodian-org-8-23",
+      "status": "publish",
+      "modified": "2026-09-17T18:45:53",
+      "link": "https://onegodian.org/onegodian-org-8-23/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian.org (8.23)"
+    },
+    {
+      "id": 6010,
+      "slug": "omos-alignment-score",
+      "status": "publish",
+      "modified": "2026-09-16T17:46:29",
+      "link": "https://onegodian.org/omos-alignment-score/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OMOS Alignment Score™"
+    },
+    {
+      "id": 5625,
+      "slug": "home-v7",
+      "status": "publish",
+      "modified": "2026-07-25T20:56:24",
+      "link": "https://onegodian.org/home-v7/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Home V7"
+    },
+    {
+      "id": 5578,
+      "slug": "contributors-7-13-26",
+      "status": "publish",
+      "modified": "2026-07-13T09:14:13",
+      "link": "https://onegodian.org/contributors-7-13-26/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Contributors (7.13.26)"
+    },
+    {
+      "id": 5577,
+      "slug": "onegodian-org-7-13-26",
+      "status": "publish",
+      "modified": "2026-07-15T17:47:45",
+      "link": "https://onegodian.org/onegodian-org-7-13-26/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian.org (7.13.26)"
+    },
+    {
+      "id": 5555,
+      "slug": "memberships",
+      "status": "publish",
+      "modified": "2026-07-12T15:33:42",
+      "link": "https://onegodian.org/memberships/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Memberships"
+    },
+    {
+      "id": 5443,
+      "slug": "onegodianosophy",
+      "status": "publish",
+      "modified": "2026-07-03T19:19:05",
+      "link": "https://onegodian.org/onegodianosophy/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodianosophy"
+    },
+    {
+      "id": 5415,
+      "slug": "v1",
+      "status": "publish",
+      "modified": "2026-07-03T13:19:13",
+      "link": "https://onegodian.org/v1/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "V1"
+    },
+    {
+      "id": 5389,
+      "slug": "onegodian-time-tools",
+      "status": "publish",
+      "modified": "2026-07-03T19:12:45",
+      "link": "https://onegodian.org/onegodian-time-tools/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Time Tools"
+    },
+    {
+      "id": 5384,
+      "slug": "the-dawn-of-intelligent-sovereignty",
+      "status": "publish",
+      "modified": "2026-07-03T11:50:30",
+      "link": "https://onegodian.org/the-dawn-of-intelligent-sovereignty/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "The Dawn of Intelligent Sovereignty"
+    },
+    {
+      "id": 5345,
+      "slug": "frameworks",
+      "status": "publish",
+      "modified": "2026-06-27T09:52:31",
+      "link": "https://onegodian.org/frameworks/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Frameworks"
+    },
+    {
+      "id": 5344,
+      "slug": "documentation",
+      "status": "publish",
+      "modified": "2026-06-27T09:52:31",
+      "link": "https://onegodian.org/documentation/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Documentation"
+    },
+    {
+      "id": 5336,
+      "slug": "organization",
+      "status": "publish",
+      "modified": "2026-06-27T09:46:11",
+      "link": "https://onegodian.org/organization/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Organization"
+    },
+    {
+      "id": 5320,
+      "slug": "legacy-projects",
+      "status": "publish",
+      "modified": "2026-06-27T09:41:56",
+      "link": "https://onegodian.org/legacy-projects/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Legacy Projects"
+    },
+    {
+      "id": 5319,
+      "slug": "historical-records",
+      "status": "publish",
+      "modified": "2026-06-27T09:41:56",
+      "link": "https://onegodian.org/historical-records/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Historical Records"
+    },
+    {
+      "id": 5317,
+      "slug": "timeline",
+      "status": "publish",
+      "modified": "2026-10-03T12:04:46",
+      "link": "https://onegodian.org/timeline/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Historical Timeline"
+    },
+    {
+      "id": 5316,
+      "slug": "origins",
+      "status": "publish",
+      "modified": "2026-06-27T09:41:54",
+      "link": "https://onegodian.org/origins/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Origins"
+    },
+    {
+      "id": 5308,
+      "slug": "ecosystem",
+      "status": "publish",
+      "modified": "2026-10-04T12:59:34",
+      "link": "https://onegodian.org/ecosystem/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Ecosystem"
+    },
+    {
+      "id": 5236,
+      "slug": "registration",
+      "status": "publish",
+      "modified": "2026-06-20T18:46:44",
+      "link": "https://onegodian.org/registration/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Registration"
+    },
+    {
+      "id": 5225,
+      "slug": "become-a-member",
+      "status": "publish",
+      "modified": "2026-06-20T18:38:16",
+      "link": "https://onegodian.org/become-a-member/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Become a Member"
+    },
+    {
+      "id": 5224,
+      "slug": "membership-benefits",
+      "status": "publish",
+      "modified": "2026-10-05T20:44:50",
+      "link": "https://onegodian.org/membership-benefits/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Membership Benefits"
+    },
+    {
+      "id": 5209,
+      "slug": "onegodian-org-6-20-26",
+      "status": "publish",
+      "modified": "2026-07-13T09:02:57",
+      "link": "https://onegodian.org/onegodian-org-6-20-26/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian.org (6.20.26)"
+    },
+    {
+      "id": 5187,
+      "slug": "language-culture",
+      "status": "publish",
+      "modified": "2026-06-17T09:52:31",
+      "link": "https://onegodian.org/language-culture/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Language &amp; Culture"
+    },
+    {
+      "id": 5186,
+      "slug": "volunteer",
+      "status": "publish",
+      "modified": "2026-10-03T09:10:47",
+      "link": "https://onegodian.org/volunteer/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Volunteer"
+    },
+    {
+      "id": 5188,
+      "slug": "symbols-meanings",
+      "status": "publish",
+      "modified": "2026-06-17T09:44:45",
+      "link": "https://onegodian.org/symbols-meanings/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Symbols &amp; Meanings"
+    },
+    {
+      "id": 5183,
+      "slug": "tribal-membership",
+      "status": "publish",
+      "modified": "2026-06-20T17:52:14",
+      "link": "https://onegodian.org/membership/tribal-membership/",
+      "parent": 2237,
+      "featured_media": 0,
+      "title": "Tribal Membership"
+    },
+    {
+      "id": 5174,
+      "slug": "spiritual-membership",
+      "status": "publish",
+      "modified": "2026-06-20T17:51:31",
+      "link": "https://onegodian.org/membership/spiritual-membership/",
+      "parent": 2237,
+      "featured_media": 0,
+      "title": "Spiritual Membership"
+    },
+    {
+      "id": 5175,
+      "slug": "business-membership",
+      "status": "publish",
+      "modified": "2026-06-20T17:57:43",
+      "link": "https://onegodian.org/membership/business-membership/",
+      "parent": 2237,
+      "featured_media": 0,
+      "title": "Business Membership"
+    },
+    {
+      "id": 5170,
+      "slug": "academy-home",
+      "status": "publish",
+      "modified": "2026-06-17T09:28:48",
+      "link": "https://onegodian.org/academy-home/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Academy Home"
+    },
+    {
+      "id": 5166,
+      "slug": "onegodian-dictionary",
+      "status": "publish",
+      "modified": "2026-09-17T18:26:19",
+      "link": "https://onegodian.org/onegodian-dictionary/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Dictionary"
+    },
+    {
+      "id": 5165,
+      "slug": "onegodian-lexicon",
+      "status": "publish",
+      "modified": "2026-06-18T08:49:56",
+      "link": "https://onegodian.org/onegodianese-2/onegodian-lexicon/",
+      "parent": 5164,
+      "featured_media": 0,
+      "title": "OneGodian Lexicon™"
+    },
+    {
+      "id": 5164,
+      "slug": "onegodianese-2",
+      "status": "publish",
+      "modified": "2026-06-17T09:03:21",
+      "link": "https://onegodian.org/onegodianese-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodianese"
+    },
+    {
+      "id": 5163,
+      "slug": "pronunciation-guide",
+      "status": "publish",
+      "modified": "2026-06-18T09:39:43",
+      "link": "https://onegodian.org/onegodianese/pronunciation-guide/",
+      "parent": 2231,
+      "featured_media": 0,
+      "title": "Pronunciation Guide"
+    },
+    {
+      "id": 5147,
+      "slug": "membership-status",
+      "status": "publish",
+      "modified": "2026-06-27T09:11:07",
+      "link": "https://onegodian.org/membership-status/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Membership Status"
+    },
+    {
+      "id": 5118,
+      "slug": "home-6-8-26",
+      "status": "publish",
+      "modified": "2026-06-08T07:42:45",
+      "link": "https://onegodian.org/home-6-8-26/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Home 6.8.26"
+    },
+    {
+      "id": 5025,
+      "slug": "partnership-property-collateral-loi",
+      "status": "publish",
+      "modified": "2026-06-05T12:49:13",
+      "link": "https://onegodian.org/partnership-property-collateral-loi/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Partnership / Property Collateral LOI"
+    },
+    {
+      "id": 4936,
+      "slug": "foundational-principle",
+      "status": "publish",
+      "modified": "2026-07-03T13:11:59",
+      "link": "https://onegodian.org/about/foundational-principle/",
+      "parent": 2134,
+      "featured_media": 0,
+      "title": "Foundational Principle"
+    },
+    {
+      "id": 4932,
+      "slug": "economic-financial-sciences",
+      "status": "publish",
+      "modified": "2026-05-27T07:58:35",
+      "link": "https://onegodian.org/sciences/economic-financial-sciences/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Economic &amp; Financial Sciences™"
+    },
+    {
+      "id": 4931,
+      "slug": "governance-sciences",
+      "status": "publish",
+      "modified": "2026-05-27T07:58:53",
+      "link": "https://onegodian.org/governance-sciences/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Governance Sciences™"
+    },
+    {
+      "id": 4930,
+      "slug": "systems-infrastructure-sciences",
+      "status": "publish",
+      "modified": "2026-05-27T07:59:25",
+      "link": "https://onegodian.org/sciences/systems-infrastructure-sciences/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Systems &amp; Infrastructure Sciences™"
+    },
+    {
+      "id": 4928,
+      "slug": "research-archive",
+      "status": "publish",
+      "modified": "2026-05-27T07:57:46",
+      "link": "https://onegodian.org/sciences/research-archive/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Research Archive"
+    },
+    {
+      "id": 4926,
+      "slug": "onegodian-particles",
+      "status": "publish",
+      "modified": "2026-05-27T07:54:40",
+      "link": "https://onegodian.org/sciences/onegodian-particles/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Onegodian Particles™"
+    },
+    {
+      "id": 4920,
+      "slug": "ohi-quantum-ohi",
+      "status": "publish",
+      "modified": "2026-05-27T08:01:13",
+      "link": "https://onegodian.org/sciences/ohi-quantum-ohi/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "OHI™ / Quantum-OHI™"
+    },
+    {
+      "id": 4918,
+      "slug": "onegodian-metaphysical-operating-system-omos",
+      "status": "publish",
+      "modified": "2026-05-27T08:01:51",
+      "link": "https://onegodian.org/sciences/onegodian-metaphysical-operating-system-omos/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "OneGodian Metaphysical Operating System (OMOS™)"
+    },
+    {
+      "id": 4916,
+      "slug": "science-of-the-self",
+      "status": "publish",
+      "modified": "2026-05-27T08:02:40",
+      "link": "https://onegodian.org/sciences/science-of-the-self/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Science of the Self"
+    },
+    {
+      "id": 4914,
+      "slug": "temporal-intelligence",
+      "status": "publish",
+      "modified": "2026-05-27T08:03:24",
+      "link": "https://onegodian.org/sciences/temporal-intelligence/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Temporal Intelligence"
+    },
+    {
+      "id": 4912,
+      "slug": "truth-governed-creation-2",
+      "status": "publish",
+      "modified": "2026-05-27T08:04:08",
+      "link": "https://onegodian.org/sciences/truth-governed-creation-2/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Truth-Governed Creation"
+    },
+    {
+      "id": 4910,
+      "slug": "truth-governed-creation",
+      "status": "publish",
+      "modified": "2026-05-27T08:05:40",
+      "link": "https://onegodian.org/sciences/truth-governed-creation/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Truth-Governed Creation"
+    },
+    {
+      "id": 4908,
+      "slug": "sovereign-reality-engineering",
+      "status": "publish",
+      "modified": "2026-05-27T07:32:02",
+      "link": "https://onegodian.org/sciences/sovereign-reality-engineering/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Sovereign Reality Engineering"
+    },
+    {
+      "id": 4906,
+      "slug": "hyper-conscious-systems",
+      "status": "publish",
+      "modified": "2026-05-27T08:04:52",
+      "link": "https://onegodian.org/sciences/hyper-conscious-systems/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Hyper-Conscious Systems"
+    },
+    {
+      "id": 4901,
+      "slug": "sciences",
+      "status": "publish",
+      "modified": "2026-06-10T14:09:36",
+      "link": "https://onegodian.org/sciences/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Sciences™"
+    },
+    {
+      "id": 4887,
+      "slug": "new-years",
+      "status": "publish",
+      "modified": "2026-05-26T13:41:42",
+      "link": "https://onegodian.org/new-years/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian New Years"
+    },
+    {
+      "id": 4867,
+      "slug": "discoveries-2",
+      "status": "publish",
+      "modified": "2026-05-26T12:59:12",
+      "link": "https://onegodian.org/discoveries-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Discoveries™"
+    },
+    {
+      "id": 4759,
+      "slug": "gemini-the-digital-sanctuary",
+      "status": "publish",
+      "modified": "2026-05-24T07:04:36",
+      "link": "https://onegodian.org/gemini-the-digital-sanctuary/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Gemini: The Digital Sanctuary"
+    },
+    {
+      "id": 4754,
+      "slug": "the-digital-sanctuary",
+      "status": "publish",
+      "modified": "2026-05-24T06:59:10",
+      "link": "https://onegodian.org/the-digital-sanctuary/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "the digital sanctuary"
+    },
+    {
+      "id": 4689,
+      "slug": "discoveries",
+      "status": "publish",
+      "modified": "2026-05-26T15:25:06",
+      "link": "https://onegodian.org/discoveries/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Discoveries"
+    },
+    {
+      "id": 4686,
+      "slug": "services-hub",
+      "status": "publish",
+      "modified": "2026-10-05T20:23:14",
+      "link": "https://onegodian.org/services-hub/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Services Hub"
+    },
+    {
+      "id": 4674,
+      "slug": "internship",
+      "status": "publish",
+      "modified": "2026-05-22T13:36:14",
+      "link": "https://onegodian.org/internship/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Internship"
+    },
+    {
+      "id": 4661,
+      "slug": "opportunities",
+      "status": "publish",
+      "modified": "2026-05-22T13:34:31",
+      "link": "https://onegodian.org/opportunities/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Opportunities"
+    },
+    {
+      "id": 4660,
+      "slug": "careers",
+      "status": "publish",
+      "modified": "2026-05-22T13:18:48",
+      "link": "https://onegodian.org/careers/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Careers"
+    },
+    {
+      "id": 4659,
+      "slug": "join",
+      "status": "publish",
+      "modified": "2026-05-22T13:21:27",
+      "link": "https://onegodian.org/join/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Join"
+    },
+    {
+      "id": 4658,
+      "slug": "leadership",
+      "status": "publish",
+      "modified": "2026-05-22T13:15:49",
+      "link": "https://onegodian.org/leadership/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Leadership"
+    },
+    {
+      "id": 4657,
+      "slug": "workforce-development",
+      "status": "publish",
+      "modified": "2026-05-22T13:20:29",
+      "link": "https://onegodian.org/workforce-development/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Workforce Development"
+    },
+    {
+      "id": 4654,
+      "slug": "team",
+      "status": "publish",
+      "modified": "2026-06-16T10:41:26",
+      "link": "https://onegodian.org/team/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Team"
+    },
+    {
+      "id": 4647,
+      "slug": "remember-who-you-are",
+      "status": "publish",
+      "modified": "2026-10-03T11:25:35",
+      "link": "https://onegodian.org/remember-who-you-are/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian: Remember"
+    },
+    {
+      "id": 4620,
+      "slug": "b2b-entrepreneur-services",
+      "status": "publish",
+      "modified": "2026-05-21T15:12:45",
+      "link": "https://onegodian.org/b2b-entrepreneur-services/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "B2B &#038; Entrepreneur Services"
+    },
+    {
+      "id": 4616,
+      "slug": "omos",
+      "status": "publish",
+      "modified": "2026-05-21T10:10:13",
+      "link": "https://onegodian.org/omos/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OMOS"
+    },
+    {
+      "id": 4581,
+      "slug": "developer-docs",
+      "status": "publish",
+      "modified": "2026-05-20T19:00:12",
+      "link": "https://onegodian.org/developers/developer-docs/",
+      "parent": 4573,
+      "featured_media": 0,
+      "title": "Developer Docs"
+    },
+    {
+      "id": 4578,
+      "slug": "developer-status",
+      "status": "publish",
+      "modified": "2026-05-20T12:56:19",
+      "link": "https://onegodian.org/developers/developer-status/",
+      "parent": 4573,
+      "featured_media": 0,
+      "title": "Developer Status"
+    },
+    {
+      "id": 4572,
+      "slug": "developer-docs",
+      "status": "publish",
+      "modified": "2026-05-20T11:25:40",
+      "link": "https://onegodian.org/developer/developer-docs/",
+      "parent": 2381,
+      "featured_media": 0,
+      "title": "Developer Docs"
+    },
+    {
+      "id": 4571,
+      "slug": "developer-api",
+      "status": "publish",
+      "modified": "2026-05-20T10:59:12",
+      "link": "https://onegodian.org/developers/developer-api/",
+      "parent": 4573,
+      "featured_media": 0,
+      "title": "Developer API"
+    },
+    {
+      "id": 4568,
+      "slug": "api-keys",
+      "status": "publish",
+      "modified": "2026-05-20T10:58:32",
+      "link": "https://onegodian.org/developers/api-keys/",
+      "parent": 4573,
+      "featured_media": 0,
+      "title": "API Keys"
+    },
+    {
+      "id": 4573,
+      "slug": "developers",
+      "status": "publish",
+      "modified": "2026-05-20T10:58:49",
+      "link": "https://onegodian.org/developers/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Developers"
+    },
+    {
+      "id": 4567,
+      "slug": "system-status-2",
+      "status": "publish",
+      "modified": "2026-05-20T10:49:23",
+      "link": "https://onegodian.org/system-status-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "System Status"
+    },
+    {
+      "id": 4566,
+      "slug": "platform-updates",
+      "status": "publish",
+      "modified": "2026-05-20T10:45:57",
+      "link": "https://onegodian.org/platform-updates/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Platform Updates"
+    },
+    {
+      "id": 4564,
+      "slug": "system-status",
+      "status": "publish",
+      "modified": "2026-05-20T10:45:07",
+      "link": "https://onegodian.org/system-status/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "System Status"
+    },
+    {
+      "id": 4507,
+      "slug": "onegodianese-language-v1",
+      "status": "publish",
+      "modified": "2026-05-18T11:35:48",
+      "link": "https://onegodian.org/onegodianese-language-v1/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodianese Language V1"
+    },
+    {
+      "id": 4413,
+      "slug": "membership-questions",
+      "status": "publish",
+      "modified": "2026-06-24T11:11:33",
+      "link": "https://onegodian.org/membership-questions/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Membership Questions"
+    },
+    {
+      "id": 4409,
+      "slug": "general-inquiry",
+      "status": "publish",
+      "modified": "2026-05-17T12:12:44",
+      "link": "https://onegodian.org/general-inquiry/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "General Inquiry"
+    },
+    {
+      "id": 4339,
+      "slug": "omos-core-tools-plugin",
+      "status": "publish",
+      "modified": "2026-05-17T09:21:51",
+      "link": "https://onegodian.org/plugins/omos-core-tools-plugin/",
+      "parent": 4122,
+      "featured_media": 0,
+      "title": "OMOS Core Tools Plugin"
+    },
+    {
+      "id": 4338,
+      "slug": "onegodian-galaxy-plugin",
+      "status": "publish",
+      "modified": "2026-05-17T09:21:16",
+      "link": "https://onegodian.org/plugins/onegodian-galaxy-plugin/",
+      "parent": 4122,
+      "featured_media": 0,
+      "title": "OneGodian Galaxy Plugin"
+    },
+    {
+      "id": 4336,
+      "slug": "onegodian-llm-synthesis-engine-plugin",
+      "status": "publish",
+      "modified": "2026-05-17T09:19:42",
+      "link": "https://onegodian.org/plugins/onegodian-llm-synthesis-engine-plugin/",
+      "parent": 4122,
+      "featured_media": 0,
+      "title": "OneGodian LLM Synthesis Engine Plugin"
+    },
+    {
+      "id": 4295,
+      "slug": "university-of-onegodian",
+      "status": "publish",
+      "modified": "2026-07-06T18:39:18",
+      "link": "https://onegodian.org/university-of-onegodian/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "University of OneGodian"
+    },
+    {
+      "id": 4281,
+      "slug": "calendar",
+      "status": "publish",
+      "modified": "2026-05-26T13:44:30",
+      "link": "https://onegodian.org/calendar/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Calendar System"
+    },
+    {
+      "id": 4278,
+      "slug": "calendar-overview",
+      "status": "publish",
+      "modified": "2026-05-16T12:38:32",
+      "link": "https://onegodian.org/calendar-overview/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Calendar™ • Overview"
+    },
+    {
+      "id": 4266,
+      "slug": "museum",
+      "status": "publish",
+      "modified": "2026-05-16T13:46:34",
+      "link": "https://onegodian.org/museum/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Museum"
+    },
+    {
+      "id": 4262,
+      "slug": "timekeeping-standard-ots-v5",
+      "status": "publish",
+      "modified": "2026-10-30T19:28:52",
+      "link": "https://onegodian.org/timekeeping-standard-ots-v5/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Timekeeping Standard (OTS-V5)"
+    },
+    {
+      "id": 4251,
+      "slug": "calendar-interface-v1",
+      "status": "publish",
+      "modified": "2026-07-03T13:21:24",
+      "link": "https://onegodian.org/calendar-interface-v1/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Calendar Interface V1"
+    },
+    {
+      "id": 4169,
+      "slug": "support",
+      "status": "publish",
+      "modified": "2026-09-27T23:03:35",
+      "link": "https://onegodian.org/support/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Support"
+    },
+    {
+      "id": 4160,
+      "slug": "development-profile",
+      "status": "publish",
+      "modified": "2026-05-16T07:01:21",
+      "link": "https://onegodian.org/development-profile/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Development Profile"
+    },
+    {
+      "id": 4155,
+      "slug": "affordable-housing-developer-profile",
+      "status": "publish",
+      "modified": "2026-05-16T06:52:08",
+      "link": "https://onegodian.org/affordable-housing-developer-profile/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Affordable Housing Developer Profile"
+    },
+    {
+      "id": 4153,
+      "slug": "4153-2",
+      "status": "publish",
+      "modified": "2026-05-17T14:08:31",
+      "link": "https://onegodian.org/4153-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Apply"
+    },
+    {
+      "id": 4150,
+      "slug": "affiliate-program",
+      "status": "publish",
+      "modified": "2026-05-16T06:40:27",
+      "link": "https://onegodian.org/affiliate-program/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Affiliate Program"
+    },
+    {
+      "id": 4137,
+      "slug": "onegodian-capital-plugin",
+      "status": "publish",
+      "modified": "2026-05-12T19:02:38",
+      "link": "https://onegodian.org/plugins/onegodian-capital-plugin/",
+      "parent": 4122,
+      "featured_media": 0,
+      "title": "OneGodian Capital Plugin"
+    },
+    {
+      "id": 4128,
+      "slug": "onegodian-platform-plugin",
+      "status": "publish",
+      "modified": "2026-05-17T09:12:15",
+      "link": "https://onegodian.org/plugins/onegodian-platform-plugin/",
+      "parent": 4122,
+      "featured_media": 0,
+      "title": "OneGodian Platform Plugin"
+    },
+    {
+      "id": 4122,
+      "slug": "plugins",
+      "status": "publish",
+      "modified": "2026-05-17T10:01:11",
+      "link": "https://onegodian.org/plugins/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Plugins"
+    },
+    {
+      "id": 4059,
+      "slug": "contributors",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:49",
+      "link": "https://onegodian.org/contributors/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Contributors"
+    },
+    {
+      "id": 4054,
+      "slug": "establish-a-home-for-onegodian",
+      "status": "publish",
+      "modified": "2026-05-12T14:17:11",
+      "link": "https://onegodian.org/establish-a-home-for-onegodian/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Establish a Home for ONEGODIAN™"
+    },
+    {
+      "id": 4046,
+      "slug": "remember-v1",
+      "status": "publish",
+      "modified": "2026-06-07T07:02:47",
+      "link": "https://onegodian.org/remember-v1/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Remember V1"
+    },
+    {
+      "id": 3996,
+      "slug": "member-id",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:45",
+      "link": "https://onegodian.org/member-id/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "My OneGodian ID"
+    },
+    {
+      "id": 3995,
+      "slug": "certificates",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:44",
+      "link": "https://onegodian.org/certificates/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Certificates"
+    },
+    {
+      "id": 3992,
+      "slug": "onegodian-id-card-admin",
+      "status": "publish",
+      "modified": "2026-05-05T08:28:49",
+      "link": "https://onegodian.org/onegodian-id-card-admin/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian ID Card Admin"
+    },
+    {
+      "id": 3991,
+      "slug": "my-onegodian-id-card",
+      "status": "publish",
+      "modified": "2026-10-04T12:44:05",
+      "link": "https://onegodian.org/my-onegodian-id-card/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "My OneGodian ID Card"
+    },
+    {
+      "id": 3990,
+      "slug": "onegodian-id-card",
+      "status": "publish",
+      "modified": "2026-05-17T12:32:00",
+      "link": "https://onegodian.org/onegodian-id-card/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian ID Card"
+    },
+    {
+      "id": 3987,
+      "slug": "member-save-offer",
+      "status": "publish",
+      "modified": "2026-05-04T20:37:34",
+      "link": "https://onegodian.org/member-save-offer/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Member Save Offer"
+    },
+    {
+      "id": 3986,
+      "slug": "membership-pricing",
+      "status": "publish",
+      "modified": "2026-05-16T10:47:45",
+      "link": "https://onegodian.org/membership-pricing/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Membership Pricing"
+    },
+    {
+      "id": 3958,
+      "slug": "onegodian-university-lms-plugin",
+      "status": "publish",
+      "modified": "2026-05-17T09:13:20",
+      "link": "https://onegodian.org/plugins/onegodian-university-lms-plugin/",
+      "parent": 4122,
+      "featured_media": 0,
+      "title": "Onegodian University LMS Plugin"
+    },
+    {
+      "id": 3954,
+      "slug": "onegodian-members-plugin",
+      "status": "publish",
+      "modified": "2026-05-17T09:27:31",
+      "link": "https://onegodian.org/plugins/onegodian-members-plugin/",
+      "parent": 4122,
+      "featured_media": 0,
+      "title": "Onegodian Members Plugin"
+    },
+    {
+      "id": 3862,
+      "slug": "resources-2",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:45",
+      "link": "https://onegodian.org/resources-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Member Resources"
+    },
+    {
+      "id": 3861,
+      "slug": "dashboard",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:31",
+      "link": "https://onegodian.org/dashboard/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Member Dashboard"
+    },
+    {
+      "id": 3855,
+      "slug": "login",
+      "status": "publish",
+      "modified": "2026-10-03T16:25:02",
+      "link": "https://onegodian.org/login/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Login"
+    },
+    {
+      "id": 3822,
+      "slug": "onegodian-generator-cl",
+      "status": "publish",
+      "modified": "2026-04-12T14:06:05",
+      "link": "https://onegodian.org/onegodian-generator-cl/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Generator (CL)"
+    },
+    {
+      "id": 3798,
+      "slug": "foundation-day",
+      "status": "publish",
+      "modified": "2026-07-03T13:27:46",
+      "link": "https://onegodian.org/foundation-day/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Foundation Day"
+    },
+    {
+      "id": 3787,
+      "slug": "gemini-sanctuary",
+      "status": "publish",
+      "modified": "2026-04-10T05:34:54",
+      "link": "https://onegodian.org/gemini-sanctuary/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Gemini Sanctuary"
+    },
+    {
+      "id": 3774,
+      "slug": "institutional-launch",
+      "status": "publish",
+      "modified": "2026-04-09T21:15:58",
+      "link": "https://onegodian.org/institutional-launch/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian — Institutional Launch (April 2026)"
+    },
+    {
+      "id": 3622,
+      "slug": "onegodian-llm",
+      "status": "publish",
+      "modified": "2026-03-27T08:13:09",
+      "link": "https://onegodian.org/onegodian-llm/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian LLM"
+    },
+    {
+      "id": 3477,
+      "slug": "what-the-worlds-most-powerful-ais-said-about-onegodian",
+      "status": "publish",
+      "modified": "2026-03-26T06:53:13",
+      "link": "https://onegodian.org/what-the-worlds-most-powerful-ais-said-about-onegodian/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "What The World&#8217;s Most Powerful AIs Said About ONEGODIAN"
+    },
+    {
+      "id": 3392,
+      "slug": "instructor-registration",
+      "status": "publish",
+      "modified": "2026-03-24T10:44:20",
+      "link": "https://onegodian.org/instructor-registration/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Instructor Registration"
+    },
+    {
+      "id": 3391,
+      "slug": "student-registration",
+      "status": "publish",
+      "modified": "2026-03-24T10:44:20",
+      "link": "https://onegodian.org/student-registration/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Student Registration"
+    },
+    {
+      "id": 3390,
+      "slug": "onegodian-university",
+      "status": "publish",
+      "modified": "2026-03-24T10:44:20",
+      "link": "https://onegodian.org/onegodian-university/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian University"
+    },
+    {
+      "id": 2580,
+      "slug": "happy-onegodian-new-year",
+      "status": "publish",
+      "modified": "2026-03-16T10:08:45",
+      "link": "https://onegodian.org/happy-onegodian-new-year/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Happy Onegodian New Year"
+    },
+    {
+      "id": 2464,
+      "slug": "terms-of-use-2",
+      "status": "publish",
+      "modified": "2026-03-12T08:59:00",
+      "link": "https://onegodian.org/terms-of-use-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Terms of Use"
+    },
+    {
+      "id": 2463,
+      "slug": "privacy-policy-3",
+      "status": "publish",
+      "modified": "2026-03-12T08:58:00",
+      "link": "https://onegodian.org/privacy-policy-3/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Privacy Policy"
+    },
+    {
+      "id": 2462,
+      "slug": "founder-profile",
+      "status": "publish",
+      "modified": "2026-07-03T13:07:18",
+      "link": "https://onegodian.org/about/founder-profile/",
+      "parent": 2134,
+      "featured_media": 0,
+      "title": "Founder Profile"
+    },
+    {
+      "id": 2459,
+      "slug": "books-downloads",
+      "status": "publish",
+      "modified": "2026-03-12T08:54:00",
+      "link": "https://onegodian.org/books-downloads/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Books &#038; Downloads"
+    },
+    {
+      "id": 2458,
+      "slug": "youre-probably-onegodian",
+      "status": "publish",
+      "modified": "2026-07-03T12:58:04",
+      "link": "https://onegodian.org/about/youre-probably-onegodian/",
+      "parent": 2134,
+      "featured_media": 0,
+      "title": "You’re Probably OneGodian"
+    },
+    {
+      "id": 2457,
+      "slug": "projects",
+      "status": "publish",
+      "modified": "2026-03-12T08:52:00",
+      "link": "https://onegodian.org/projects/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Projects"
+    },
+    {
+      "id": 2456,
+      "slug": "indigenous-nation-of-onegodia",
+      "status": "publish",
+      "modified": "2026-03-12T08:51:00",
+      "link": "https://onegodian.org/indigenous-nation-of-onegodia/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Indigenous Nation of Onegodia"
+    },
+    {
+      "id": 2454,
+      "slug": "thought-leadership",
+      "status": "publish",
+      "modified": "2026-03-12T08:49:00",
+      "link": "https://onegodian.org/thought-leadership/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Thought Leadership"
+    },
+    {
+      "id": 2453,
+      "slug": "spiritual-teachings",
+      "status": "publish",
+      "modified": "2026-03-12T08:48:00",
+      "link": "https://onegodian.org/spiritual-teachings/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Spiritual Teachings"
+    },
+    {
+      "id": 2452,
+      "slug": "culture-identity",
+      "status": "publish",
+      "modified": "2026-03-12T08:47:00",
+      "link": "https://onegodian.org/culture-identity/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Culture &#038; Identity"
+    },
+    {
+      "id": 2451,
+      "slug": "history-chronology",
+      "status": "publish",
+      "modified": "2026-05-26T13:08:18",
+      "link": "https://onegodian.org/history-chronology/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "History &#038; Chronology"
+    },
+    {
+      "id": 2450,
+      "slug": "archive-2",
+      "status": "publish",
+      "modified": "2026-03-12T08:45:00",
+      "link": "https://onegodian.org/archive-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Archive"
+    },
+    {
+      "id": 2449,
+      "slug": "glossary",
+      "status": "publish",
+      "modified": "2026-11-01T09:51:10",
+      "link": "https://onegodian.org/glossary/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Glossary"
+    },
+    {
+      "id": 2447,
+      "slug": "onegodian-new-year-day",
+      "status": "publish",
+      "modified": "2026-05-26T13:39:30",
+      "link": "https://onegodian.org/onegodian-new-year-day/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Calendar"
+    },
+    {
+      "id": 2446,
+      "slug": "education-2",
+      "status": "publish",
+      "modified": "2026-03-12T08:41:00",
+      "link": "https://onegodian.org/education-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Education"
+    },
+    {
+      "id": 2444,
+      "slug": "what-is-onegodian",
+      "status": "publish",
+      "modified": "2026-11-08T09:50:30",
+      "link": "https://onegodian.org/what-is-onegodian/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "What Is Onegodian?"
+    },
+    {
+      "id": 2443,
+      "slug": "founder-2",
+      "status": "publish",
+      "modified": "2026-03-12T08:38:00",
+      "link": "https://onegodian.org/founder-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "The Founder"
+    },
+    {
+      "id": 2508,
+      "slug": "digital-museum-of-mekwanaskihk",
+      "status": "publish",
+      "modified": "2026-05-16T12:31:16",
+      "link": "https://onegodian.org/digital-museum-of-mekwanaskihk/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Digital Museum of Mekwanaskīhk"
+    },
+    {
+      "id": 2438,
+      "slug": "timestamp-standard",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/timestamp-standard/",
+      "parent": 2405,
+      "featured_media": 0,
+      "title": "Timestamp &#038; Dating Standard"
+    },
+    {
+      "id": 2437,
+      "slug": "store",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/store/",
+      "parent": 2405,
+      "featured_media": 0,
+      "title": "Digital Products"
+    },
+    {
+      "id": 2436,
+      "slug": "educators",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/educators/",
+      "parent": 2405,
+      "featured_media": 0,
+      "title": "Educators"
+    },
+    {
+      "id": 2435,
+      "slug": "certification",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/certification/",
+      "parent": 2405,
+      "featured_media": 0,
+      "title": "Certification"
+    },
+    {
+      "id": 2434,
+      "slug": "resources",
+      "status": "publish",
+      "modified": "2026-06-05T14:08:18",
+      "link": "https://onegodian.org/resources/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Resources"
+    },
+    {
+      "id": 2433,
+      "slug": "writing-standards",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/grammar/writing-standards/",
+      "parent": 2427,
+      "featured_media": 0,
+      "title": "Writing Standards"
+    },
+    {
+      "id": 2432,
+      "slug": "pronunciation",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/grammar/pronunciation/",
+      "parent": 2427,
+      "featured_media": 0,
+      "title": "Pronunciation"
+    },
+    {
+      "id": 2431,
+      "slug": "syntax-rules",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/grammar/syntax-rules/",
+      "parent": 2427,
+      "featured_media": 0,
+      "title": "Syntax Rules"
+    },
+    {
+      "id": 2430,
+      "slug": "sovereign-tense",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/grammar/sovereign-tense/",
+      "parent": 2427,
+      "featured_media": 0,
+      "title": "Sovereign Tense"
+    },
+    {
+      "id": 2429,
+      "slug": "verb-structure",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/grammar/verb-structure/",
+      "parent": 2427,
+      "featured_media": 0,
+      "title": "Verb Structure"
+    },
+    {
+      "id": 2428,
+      "slug": "sentence-architecture",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/grammar/sentence-architecture/",
+      "parent": 2427,
+      "featured_media": 0,
+      "title": "Sentence Architecture"
+    },
+    {
+      "id": 2427,
+      "slug": "grammar",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/grammar/",
+      "parent": 2405,
+      "featured_media": 0,
+      "title": "Grammar &#038; Structure"
+    },
+    {
+      "id": 2426,
+      "slug": "institutional-terms",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/lexicon/institutional-terms/",
+      "parent": 2420,
+      "featured_media": 0,
+      "title": "Institutional Terms"
+    },
+    {
+      "id": 2425,
+      "slug": "spiritual-terms",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/lexicon/spiritual-terms/",
+      "parent": 2420,
+      "featured_media": 0,
+      "title": "Spiritual Terms"
+    },
+    {
+      "id": 2424,
+      "slug": "philosophical-terms",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/lexicon/philosophical-terms/",
+      "parent": 2420,
+      "featured_media": 0,
+      "title": "Philosophical Terms"
+    },
+    {
+      "id": 2423,
+      "slug": "sovereignty-terms",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/lexicon/sovereignty-terms/",
+      "parent": 2420,
+      "featured_media": 0,
+      "title": "Sovereignty Terms"
+    },
+    {
+      "id": 2422,
+      "slug": "identity-terms",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/lexicon/identity-terms/",
+      "parent": 2420,
+      "featured_media": 0,
+      "title": "Identity Terms"
+    },
+    {
+      "id": 2421,
+      "slug": "foundational-terms",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/lexicon/foundational-terms/",
+      "parent": 2420,
+      "featured_media": 0,
+      "title": "Foundational Terms"
+    },
+    {
+      "id": 2420,
+      "slug": "lexicon",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/lexicon/",
+      "parent": 2405,
+      "featured_media": 0,
+      "title": "Lexicon"
+    },
+    {
+      "id": 2419,
+      "slug": "month-12-fluency-and-certification",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-12-fluency-and-certification/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 12 — Fluency &#038; Certification"
+    },
+    {
+      "id": 2418,
+      "slug": "month-11-master-expression",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-11-master-expression/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 11 — Master Expression"
+    },
+    {
+      "id": 2417,
+      "slug": "month-10-institutional-language",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-10-institutional-language/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 10 — Institutional Language"
+    },
+    {
+      "id": 2416,
+      "slug": "month-9-spiritual-integration",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-9-spiritual-integration/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 9 — Spiritual Integration"
+    },
+    {
+      "id": 2415,
+      "slug": "month-8-symbolic-syntax",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-8-symbolic-syntax/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 8 — Symbolic Syntax"
+    },
+    {
+      "id": 2414,
+      "slug": "month-7-philosophical-vocabulary",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-7-philosophical-vocabulary/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 7 — Philosophical Vocabulary"
+    },
+    {
+      "id": 2413,
+      "slug": "month-6-narrative-construction",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-6-narrative-construction/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 6 — Narrative Construction"
+    },
+    {
+      "id": 2412,
+      "slug": "month-5-identity-language",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-5-identity-language/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 5 — Identity Language"
+    },
+    {
+      "id": 2411,
+      "slug": "month-4-sovereign-expression",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-4-sovereign-expression/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 4 — Sovereign Expression"
+    },
+    {
+      "id": 2410,
+      "slug": "month-3-meaning-architecture",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-3-meaning-architecture/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 3 — Meaning Architecture"
+    },
+    {
+      "id": 2409,
+      "slug": "month-2-structure",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-2-structure/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 2 — Structure"
+    },
+    {
+      "id": 2408,
+      "slug": "month-1-foundations",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/month-1-foundations/",
+      "parent": 2407,
+      "featured_media": 0,
+      "title": "Month 1 — Foundations"
+    },
+    {
+      "id": 2407,
+      "slug": "curriculum",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/curriculum/",
+      "parent": 2405,
+      "featured_media": 0,
+      "title": "Curriculum"
+    },
+    {
+      "id": 2406,
+      "slug": "about",
+      "status": "publish",
+      "modified": "2026-03-10T15:00:00",
+      "link": "https://onegodian.org/about/",
+      "parent": 2405,
+      "featured_media": 0,
+      "title": "About Onegodianese™"
+    },
+    {
+      "id": 2244,
+      "slug": "developer-resources",
+      "status": "publish",
+      "modified": "2026-05-18T12:50:39",
+      "link": "https://onegodian.org/developer-resources/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Developer Resources"
+    },
+    {
+      "id": 2243,
+      "slug": "guides",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/guides/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Guides"
+    },
+    {
+      "id": 2242,
+      "slug": "templates",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/templates/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Templates"
+    },
+    {
+      "id": 2241,
+      "slug": "downloads",
+      "status": "publish",
+      "modified": "2026-05-16T11:25:58",
+      "link": "https://onegodian.org/downloads/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Downloads"
+    },
+    {
+      "id": 2240,
+      "slug": "documents",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/documents/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Documents"
+    },
+    {
+      "id": 2238,
+      "slug": "cultural-initiatives",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/cultural-initiatives/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Cultural Initiatives"
+    },
+    {
+      "id": 2237,
+      "slug": "membership",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:32",
+      "link": "https://onegodian.org/membership/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Membership"
+    },
+    {
+      "id": 2236,
+      "slug": "teaching-structured-thinking",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/teaching-structured-thinking/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Teaching Structured Thinking"
+    },
+    {
+      "id": 2235,
+      "slug": "whitepapers",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/whitepapers/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Whitepapers"
+    },
+    {
+      "id": 2234,
+      "slug": "onegodian-curriculum",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/onegodian-curriculum/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Curriculum"
+    },
+    {
+      "id": 2233,
+      "slug": "learning-center",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/learning-center/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Learning Center"
+    },
+    {
+      "id": 2232,
+      "slug": "legal-institutional-context",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/legal-institutional-context/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Legal &#038; Institutional Context"
+    },
+    {
+      "id": 2231,
+      "slug": "onegodianese",
+      "status": "publish",
+      "modified": "2026-05-18T12:41:20",
+      "link": "https://onegodian.org/onegodianese/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodianese Language"
+    },
+    {
+      "id": 2229,
+      "slug": "onegodian-worldview",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/onegodian-worldview/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Worldview"
+    },
+    {
+      "id": 2228,
+      "slug": "about-onegodianorg",
+      "status": "publish",
+      "modified": "2026-05-16T13:52:03",
+      "link": "https://onegodian.org/about-onegodianorg/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "About Onegodian.org"
+    },
+    {
+      "id": 69,
+      "slug": "global-dialogue",
+      "status": "publish",
+      "modified": "2026-05-21T14:24:11",
+      "link": "https://onegodian.org/global-dialogue/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Global Dialogue"
+    },
+    {
+      "id": 68,
+      "slug": "future-civilization-framework",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/future-civilization-framework/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Future Civilization Framework"
+    },
+    {
+      "id": 67,
+      "slug": "economic-model",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/economic-model/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Economic Model"
+    },
+    {
+      "id": 66,
+      "slug": "institutional-strategy",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/institutional-strategy/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Institutional Strategy"
+    },
+    {
+      "id": 65,
+      "slug": "the-architecture-of-onegodian",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/the-architecture-of-onegodian/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "The Architecture of Onegodian"
+    },
+    {
+      "id": 64,
+      "slug": "contact",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:51",
+      "link": "https://onegodian.org/contact/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Contact OneGodian"
+    },
+    {
+      "id": 63,
+      "slug": "compliance-notice",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/compliance-notice/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Compliance Notice"
+    },
+    {
+      "id": 62,
+      "slug": "copyright-authorship",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/copyright-authorship/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Copyright &#038; Authorship"
+    },
+    {
+      "id": 61,
+      "slug": "intellectual-property-notice",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/intellectual-property-notice/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Intellectual Property Notice"
+    },
+    {
+      "id": 60,
+      "slug": "privacy-policy-2",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/privacy-policy-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Privacy Policy"
+    },
+    {
+      "id": 59,
+      "slug": "terms-of-use",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/terms-of-use/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Terms of Use"
+    },
+    {
+      "id": 52,
+      "slug": "member-certificates",
+      "status": "publish",
+      "modified": "2026-11-01T08:08:45",
+      "link": "https://onegodian.org/member-certificates/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Member Certificates"
+    },
+    {
+      "id": 50,
+      "slug": "books-store",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/books-store/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Books Store"
+    },
+    {
+      "id": 49,
+      "slug": "digital-downloads",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/digital-downloads/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Digital Downloads"
+    },
+    {
+      "id": 48,
+      "slug": "store-2",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/store-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Store"
+    },
+    {
+      "id": 47,
+      "slug": "media-resources",
+      "status": "publish",
+      "modified": "2026-11-10T16:50:21",
+      "link": "https://onegodian.org/media-resources/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Media Resources"
+    },
+    {
+      "id": 46,
+      "slug": "press",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/press/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Press"
+    },
+    {
+      "id": 44,
+      "slug": "articles",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/articles/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Articles"
+    },
+    {
+      "id": 43,
+      "slug": "onegodian-news",
+      "status": "publish",
+      "modified": "2026-11-08T10:05:56",
+      "link": "https://onegodian.org/onegodian-news/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian News"
+    },
+    {
+      "id": 42,
+      "slug": "operational-development-fund",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/operational-development-fund/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Operational Development Fund"
+    },
+    {
+      "id": 41,
+      "slug": "where-contributions-go",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/where-contributions-go/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Where Contributions Go"
+    },
+    {
+      "id": 40,
+      "slug": "transparency",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/transparency/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Transparency"
+    },
+    {
+      "id": 39,
+      "slug": "support-the-project",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/support-the-project/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Support the Project"
+    },
+    {
+      "id": 38,
+      "slug": "contribute",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/contribute/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Contribute"
+    },
+    {
+      "id": 37,
+      "slug": "public-conversations",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/public-conversations/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Public Conversations"
+    },
+    {
+      "id": 36,
+      "slug": "events",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/events/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Events"
+    },
+    {
+      "id": 35,
+      "slug": "indigenous-initiatives",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/indigenous-initiatives/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Indigenous Initiatives"
+    },
+    {
+      "id": 31,
+      "slug": "time-governance-standards",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/time-governance-standards/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Time Governance Standards"
+    },
+    {
+      "id": 30,
+      "slug": "time-conversion-tools",
+      "status": "publish",
+      "modified": "2026-07-03T21:00:08",
+      "link": "https://onegodian.org/time-conversion-tools/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Time Conversion Tools"
+    },
+    {
+      "id": 29,
+      "slug": "dual-dating-system",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/dual-dating-system/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Dual Dating System"
+    },
+    {
+      "id": 28,
+      "slug": "otsv4-calendar-system",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/otsv4-calendar-system/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OTS‑V4 Calendar System"
+    },
+    {
+      "id": 27,
+      "slug": "time",
+      "status": "publish",
+      "modified": "2026-05-27T07:56:57",
+      "link": "https://onegodian.org/sciences/time/",
+      "parent": 4901,
+      "featured_media": 0,
+      "title": "Onegodian Time"
+    },
+    {
+      "id": 26,
+      "slug": "declarations-records",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/declarations-records/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Declarations &#038; Records"
+    },
+    {
+      "id": 25,
+      "slug": "historical-documents",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/historical-documents/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Historical Documents"
+    },
+    {
+      "id": 24,
+      "slug": "archives",
+      "status": "publish",
+      "modified": "2026-10-31T20:40:03",
+      "link": "https://onegodian.org/archives/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Archives | OneGodian.org"
+    },
+    {
+      "id": 23,
+      "slug": "milestones",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/milestones/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Milestones"
+    },
+    {
+      "id": 22,
+      "slug": "chronology",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/chronology/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Chronology"
+    },
+    {
+      "id": 21,
+      "slug": "knowledge-architecture",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/knowledge-architecture/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Knowledge Architecture"
+    },
+    {
+      "id": 19,
+      "slug": "research-papers",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/research-papers/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Research &#038; Papers"
+    },
+    {
+      "id": 17,
+      "slug": "onegodian-books",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/onegodian-books/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Books"
+    },
+    {
+      "id": 16,
+      "slug": "12-month-sovereign-learning-program",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/12-month-sovereign-learning-program/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "12-Month Sovereign Learning Program"
+    },
+    {
+      "id": 13,
+      "slug": "compliance-institutional-readiness",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/compliance-institutional-readiness/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Compliance &#038; Institutional Readiness"
+    },
+    {
+      "id": 11,
+      "slug": "governance-framework",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/governance-framework/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Governance Framework"
+    },
+    {
+      "id": 10,
+      "slug": "what-sovereign-means-in-this-context",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/what-sovereign-means-in-this-context/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "What Sovereign Means in This Context"
+    },
+    {
+      "id": 9,
+      "slug": "identity-principles",
+      "status": "publish",
+      "modified": "2026-10-28T21:45:52",
+      "link": "https://onegodian.org/identity-principles/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Identity &#038; Principles"
+    },
+    {
+      "id": 6,
+      "slug": "the-one-doctrine",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/the-one-doctrine/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "The One Doctrine"
+    },
+    {
+      "id": 5,
+      "slug": "onegodian-philosophy",
+      "status": "publish",
+      "modified": "2026-03-10T09:12:00",
+      "link": "https://onegodian.org/onegodian-philosophy/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Philosophy"
+    },
+    {
+      "id": 2391,
+      "slug": "jurisdiction-notice",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/jurisdiction-notice/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Jurisdiction Notice"
+    },
+    {
+      "id": 2390,
+      "slug": "trademarks",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/trademarks/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Trademark Notice"
+    },
+    {
+      "id": 2389,
+      "slug": "copyright",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/copyright/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Copyright Notice"
+    },
+    {
+      "id": 2388,
+      "slug": "ip-protection",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/ip-protection/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "IP Protection"
+    },
+    {
+      "id": 2387,
+      "slug": "disclaimer",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/disclaimer/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "General Disclaimer"
+    },
+    {
+      "id": 2386,
+      "slug": "terms",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/terms/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Terms of Use"
+    },
+    {
+      "id": 2385,
+      "slug": "privacy",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/privacy/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Privacy Policy"
+    },
+    {
+      "id": 2384,
+      "slug": "developer-changelog",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/developer-changelog/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Developer Changelog"
+    },
+    {
+      "id": 2383,
+      "slug": "developer-architecture",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/developer-architecture/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Developer Architecture"
+    },
+    {
+      "id": 2382,
+      "slug": "developer-docs",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/developer-docs/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Developer Docs"
+    },
+    {
+      "id": 2381,
+      "slug": "developer",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/developer/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Developer"
+    },
+    {
+      "id": 2380,
+      "slug": "publications",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/publications/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Publications"
+    },
+    {
+      "id": 2379,
+      "slug": "lexicon",
+      "status": "publish",
+      "modified": "2026-11-01T09:55:38",
+      "link": "https://onegodian.org/lexicon/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Lexicon Compendium"
+    },
+    {
+      "id": 2377,
+      "slug": "onegodianology",
+      "status": "publish",
+      "modified": "2026-11-01T10:00:49",
+      "link": "https://onegodian.org/onegodianology/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodianology™"
+    },
+    {
+      "id": 2376,
+      "slug": "intellectual-property",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/intellectual-property/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Intellectual Property"
+    },
+    {
+      "id": 2375,
+      "slug": "sovereignty-clarification",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/sovereignty-clarification/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Sovereignty Clarification"
+    },
+    {
+      "id": 2374,
+      "slug": "legal-framework",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/legal-framework/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Legal Framework"
+    },
+    {
+      "id": 2371,
+      "slug": "invest",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/invest/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Capital &#038; Financial Instruments"
+    },
+    {
+      "id": 2370,
+      "slug": "store-3",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/store-3/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Sovereign Store"
+    },
+    {
+      "id": 2369,
+      "slug": "education",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/education/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Education &#038; Curriculum"
+    },
+    {
+      "id": 2368,
+      "slug": "technology",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/technology/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Technology Architecture"
+    },
+    {
+      "id": 2367,
+      "slug": "systems",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/systems/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Systems Overview"
+    },
+    {
+      "id": 2366,
+      "slug": "mission",
+      "status": "publish",
+      "modified": "2026-03-10T08:00:00",
+      "link": "https://onegodian.org/mission/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Mission &#038; Strategic Vision"
+    },
+    {
+      "id": 2365,
+      "slug": "founder",
+      "status": "publish",
+      "modified": "2026-11-08T10:38:58",
+      "link": "https://onegodian.org/founder/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Founder: One Gregory Onegodian™"
+    },
+    {
+      "id": 1030,
+      "slug": "community",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:45",
+      "link": "https://onegodian.org/community/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "OneGodian Community"
+    },
+    {
+      "id": 2126,
+      "slug": "qohi",
+      "status": "publish",
+      "modified": "2026-02-28T19:46:53",
+      "link": "https://onegodian.org/qohi/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "QOHI"
+    },
+    {
+      "id": 103,
+      "slug": "why-obp1-is-private",
+      "status": "publish",
+      "modified": "2026-01-18T12:10:50",
+      "link": "https://onegodian.org/why-obp1-is-private/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Why OBP-1™ Records Are Private"
+    },
+    {
+      "id": 102,
+      "slug": "how-to-verify",
+      "status": "publish",
+      "modified": "2026-01-18T12:10:50",
+      "link": "https://onegodian.org/how-to-verify/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "How to Verify"
+    },
+    {
+      "id": 101,
+      "slug": "living-qr",
+      "status": "publish",
+      "modified": "2026-01-18T12:10:50",
+      "link": "https://onegodian.org/inventions/living-qr/",
+      "parent": 100,
+      "featured_media": 0,
+      "title": "Living QR™"
+    },
+    {
+      "id": 100,
+      "slug": "inventions",
+      "status": "publish",
+      "modified": "2026-01-18T12:10:50",
+      "link": "https://onegodian.org/inventions/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Inventions"
+    },
+    {
+      "id": 2067,
+      "slug": "start-here",
+      "status": "publish",
+      "modified": "2026-08-23T12:57:24",
+      "link": "https://onegodian.org/start-here/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Where Should I Start?"
+    },
+    {
+      "id": 2060,
+      "slug": "learn",
+      "status": "publish",
+      "modified": "2026-11-01T09:49:02",
+      "link": "https://onegodian.org/learn/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Learn"
+    },
+    {
+      "id": 2005,
+      "slug": "onegodian-mysteries",
+      "status": "publish",
+      "modified": "2026-01-16T13:27:26",
+      "link": "https://onegodian.org/onegodian-mysteries/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Onegodian Mysteries™"
+    },
+    {
+      "id": 2134,
+      "slug": "about",
+      "status": "publish",
+      "modified": "2026-11-01T09:31:31",
+      "link": "https://onegodian.org/about/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "About"
+    },
+    {
+      "id": 2133,
+      "slug": "valuation",
+      "status": "publish",
+      "modified": "2025-12-30T21:01:11",
+      "link": "https://onegodian.org/valuation/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Valuation"
+    },
+    {
+      "id": 2131,
+      "slug": "worlds",
+      "status": "publish",
+      "modified": "2025-12-30T21:01:11",
+      "link": "https://onegodian.org/worlds/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Worlds"
+    },
+    {
+      "id": 2008,
+      "slug": "holdco-valuation-summary",
+      "status": "publish",
+      "modified": "2025-12-30T21:01:11",
+      "link": "https://onegodian.org/holdco-valuation-summary/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "HoldCo Valuation Summary"
+    },
+    {
+      "id": 2004,
+      "slug": "services",
+      "status": "publish",
+      "modified": "2025-12-30T21:01:11",
+      "link": "https://onegodian.org/services/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Services"
+    },
+    {
+      "id": 2002,
+      "slug": "brands",
+      "status": "publish",
+      "modified": "2025-12-30T21:01:11",
+      "link": "https://onegodian.org/brands/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Brands"
+    },
+    {
+      "id": 2001,
+      "slug": "platforms",
+      "status": "publish",
+      "modified": "2025-12-30T21:01:11",
+      "link": "https://onegodian.org/platforms/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Platforms"
+    },
+    {
+      "id": 1737,
+      "slug": "83-scriptures-second-edition",
+      "status": "publish",
+      "modified": "2026-02-11T10:42:38",
+      "link": "https://onegodian.org/83-scriptures-second-edition/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "The 83 Scriptures That Co-Sign OneGodian™ Second Edition"
+    },
+    {
+      "id": 1718,
+      "slug": "books",
+      "status": "publish",
+      "modified": "2025-12-17T13:42:19",
+      "link": "https://onegodian.org/books/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Books"
+    },
+    {
+      "id": 1485,
+      "slug": "t1",
+      "status": "publish",
+      "modified": "2025-12-06T16:20:28",
+      "link": "https://onegodian.org/t1/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "T1"
+    },
+    {
+      "id": 1486,
+      "slug": "t2",
+      "status": "publish",
+      "modified": "2025-12-06T16:19:29",
+      "link": "https://onegodian.org/t2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "T2"
+    },
+    {
+      "id": 1434,
+      "slug": "news-updates-development",
+      "status": "publish",
+      "modified": "2026-11-10T16:44:00",
+      "link": "https://onegodian.org/news-updates-development/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "News • Updates • Development"
+    },
+    {
+      "id": 1433,
+      "slug": "music",
+      "status": "publish",
+      "modified": "2025-12-06T13:33:41",
+      "link": "https://onegodian.org/music/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Music"
+    },
+    {
+      "id": 1432,
+      "slug": "podcasts",
+      "status": "publish",
+      "modified": "2025-12-06T13:33:41",
+      "link": "https://onegodian.org/podcasts/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Podcasts"
+    },
+    {
+      "id": 1400,
+      "slug": "store",
+      "status": "publish",
+      "modified": "2025-12-18T08:57:53",
+      "link": "https://onegodian.org/store/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Store"
+    },
+    {
+      "id": 8,
+      "slug": "shop",
+      "status": "publish",
+      "modified": "2025-11-30T14:57:58",
+      "link": "https://onegodian.org/shop/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Shop"
+    },
+    {
+      "id": 1146,
+      "slug": "tracking-order",
+      "status": "publish",
+      "modified": "2018-09-25T16:50:07",
+      "link": "https://onegodian.org/tracking-order/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Tracking Order"
+    },
+    {
+      "id": 1144,
+      "slug": "wishlist",
+      "status": "publish",
+      "modified": "2018-09-25T16:49:41",
+      "link": "https://onegodian.org/wishlist/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Wishlist"
+    },
+    {
+      "id": 1142,
+      "slug": "compare",
+      "status": "publish",
+      "modified": "2018-09-25T16:49:24",
+      "link": "https://onegodian.org/compare/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Compare"
+    },
+    {
+      "id": 706,
+      "slug": "news-3",
+      "status": "publish",
+      "modified": "2026-11-08T10:04:45",
+      "link": "https://onegodian.org/news-3/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "News &amp; Announcements"
+    },
+    {
+      "id": 582,
+      "slug": "faqs",
+      "status": "publish",
+      "modified": "2026-11-08T05:26:16",
+      "link": "https://onegodian.org/about/faqs/",
+      "parent": 2134,
+      "featured_media": 0,
+      "title": "FAQs Page"
+    },
+    {
+      "id": 566,
+      "slug": "our-teams",
+      "status": "publish",
+      "modified": "2018-09-14T17:46:21",
+      "link": "https://onegodian.org/pages/our-teams/",
+      "parent": 504,
+      "featured_media": 0,
+      "title": "Our Teams"
+    },
+    {
+      "id": 504,
+      "slug": "pages",
+      "status": "publish",
+      "modified": "2018-09-14T15:57:41",
+      "link": "https://onegodian.org/pages/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Pages"
+    },
+    {
+      "id": 1306,
+      "slug": "account",
+      "status": "publish",
+      "modified": "2026-11-04T21:24:48",
+      "link": "https://onegodian.org/account/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Login &#038; Account"
+    },
+    {
+      "id": 1305,
+      "slug": "checkout",
+      "status": "publish",
+      "modified": "2026-06-16T12:32:59",
+      "link": "https://onegodian.org/checkout/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Checkout"
+    },
+    {
+      "id": 1304,
+      "slug": "cart-2",
+      "status": "publish",
+      "modified": "2018-08-27T05:12:17",
+      "link": "https://onegodian.org/cart-2/",
+      "parent": 0,
+      "featured_media": 0,
+      "title": "Cart"
+    }
+  ]
+}
