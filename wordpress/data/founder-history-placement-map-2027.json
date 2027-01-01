@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "Founder conversation history + inspected OneGodian.org public pages",
+  "prepared": "2027-01-01",
+  "founder": "One Gregory Onegodian",
+  "editorialState": "review-required",
+  "canonicalJourney": "/founder-journey/",
+  "preserveMemberJourney": "/journey/",
+  "contentFile": "wordpress/pages/gregory-founder-journey-2027.md",
+  "timeline": [
+    {
+      "year": "2000s",
+      "event": "Development of the term Onegodian",
+      "evidence": "founder account",
+      "precision": "exact date unresolved"
+    },
+    {
+      "date": "2009-11-29",
+      "event": "Foundational officialization of OneGodian",
+      "evidence": "founder chronology",
+      "precision": "founder-recorded"
+    },
+    {
+      "date": "2013-01-05",
+      "event": "Copyright registration TXu 1-845-540",
+      "evidence": "identified registration number; original certificate to be attached",
+      "precision": "record-reference"
+    },
+    {
+      "year": "2017",
+      "event": "INO formation reference",
+      "evidence": "internal chronological record; entity history requires documentary reconciliation",
+      "precision": "internal-reference"
+    },
+    {
+      "date": "2018-04-11",
+      "event": "ONEGODIAN LLC established in Connecticut",
+      "evidence": "corporate formation account; link primary state filing",
+      "precision": "record-reference"
+    },
+    {
+      "date": "2020-02-23",
+      "event": "INO constitution adopted",
+      "evidence": "INO constitutional record",
+      "precision": "founder-provided document"
+    },
+    {
+      "year": "2023–2024",
+      "event": "Expansion of publications, websites, memberships and educational resources",
+      "evidence": "historical project materials",
+      "precision": "period"
+    },
+    {
+      "date": "2025-02-14",
+      "event": "O-H-I conceptual distinction between intelligence and agents",
+      "evidence": "founder statement",
+      "precision": "founder-recorded"
+    },
+    {
+      "date": "2025-03-18",
+      "event": "OneGodian Time epoch Genesis 01, 0000 OT",
+      "evidence": "OneGodian OTS-V5 internal specification",
+      "precision": "framework date"
+    },
+    {
+      "year": "2026",
+      "event": "Connected software architecture and portfolio development",
+      "evidence": "repositories, deployments and project histories; validate separately",
+      "precision": "period"
+    },
+    {
+      "year": "2027",
+      "event": "Production verification, consolidation and public documentation priorities",
+      "evidence": "strategic roadmap, not completed achievement",
+      "precision": "planned"
+    }
+  ],
+  "placements": [
+    {
+      "route": "/founder-journey/",
+      "action": "new content destination",
+      "content": "Full chronological founder narrative with evidence classes and current priorities",
+      "priority": "P0"
+    },
+    {
+      "route": "/founder-history/",
+      "action": "non-destructive contextual link",
+      "content": "Founder Journey and designer-to-developer evolution, canonical role chronology",
+      "priority": "P0"
+    },
+    {
+      "route": "/history-legacy/",
+      "action": "add founder journey card",
+      "content": "Public biography and timeline",
+      "priority": "P0"
+    },
+    {
+      "route": "/interactive-timeline/",
+      "action": "propose new archival records",
+      "content": "Relevant founder-origin and developer milestones with source fields",
+      "priority": "P1"
+    },
+    {
+      "route": "/major-milestones/",
+      "action": "add milestones only after archival record approval",
+      "content": "2009, 2013, 2018, 2020, 2025, 2026",
+      "priority": "P1"
+    },
+    {
+      "route": "/creations-inventions/",
+      "action": "link creation to founder and evidence status",
+      "content": "OneGodian, O-H-I, OTS-V5, OMOS, ACC, OIPS, ODIN, OneGodianese, OneGodian City",
+      "priority": "P1"
+    },
+    {
+      "route": "/documents-artifacts/",
+      "action": "link primary-source attachments",
+      "content": "Copyright, LLC, INO, original writings, archived commits, dated screenshots",
+      "priority": "P1"
+    },
+    {
+      "route": "/verified-records/",
+      "action": "add record verification workflow",
+      "content": "source ID, author, date, status, verification, external source",
+      "priority": "P1"
+    },
+    {
+      "route": "/digital-museum/",
+      "action": "add curated founder exhibit only with approved records",
+      "content": "Founder writings, 2009–2026 documents, CAD/design history",
+      "priority": "P2"
+    },
+    {
+      "route": "/onegodian-origins/",
+      "action": "crosslink",
+      "content": "Coinage timeline and meaning",
+      "priority": "P1"
+    },
+    {
+      "route": "/journey/",
+      "action": "preserve",
+      "content": "Do not replace or interfere with personal member account Journey Center",
+      "priority": "P0"
+    },
+    {
+      "route": "gregory.onegodian.com",
+      "action": "cross-reference, no auto publishing",
+      "content": "Developer résumé, technical proof, CAD to systems architecture, delivered work",
+      "priority": "P2"
+    }
+  ],
+  "legalAndEditorialRules": [
+    "ONEGODIAN, LLC is a private enterprise; INO is a separate religious/cultural organization.",
+    "Do not represent INO titles or spiritual assertions as government-conferred authority.",
+    "Do not equate a theory or internally named particle with independently verified science.",
+    "Do not publish unverified financial valuations, quadrillionaire claims, supernatural claims or simulated agent results as facts.",
+    "Do not disclose personal family history, DNA relationships, sensitive private records, residential locations, membership lists or account metadata by default.",
+    "Do not assert that project demos or candidate releases are deployed without verification.",
+    "Use founder's preferred attribution One Gregory Onegodian and preserve historical legal-name context only where necessary.",
+    "Treat 2000s coinage and November 29 2009 officialization as distinct record categories; note documentary gaps.",
+    "Editorial change proposals must not overwrite managed WordPress plugin pages or authenticated members' data."
+  ]
+}
